@@ -5,12 +5,21 @@ artifacts:
   agentic-access/infor-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/infor-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   asyncapi/infor-ion-events-asyncapi.yml:
     method: unknown
     evidence: no authorship recorded
   authentication/infor-authentication.yml:
     method: derived
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/infor-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -35,6 +44,9 @@ artifacts:
   collections/infor-m3-api-api.postman_collection.json:
     method: unknown
     evidence: no authorship recorded
+  compliance/infor-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   components/infor-components.yml:
     method: searched
     evidence: declared in the artifact
@@ -44,8 +56,14 @@ artifacts:
   conventions/infor-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/infor-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/infor-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/infor-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/infor-problem-types.yml:
     method: derived
@@ -60,6 +78,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   integrations/_index.yml:
@@ -77,7 +98,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -141,6 +162,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/infor-lifecycle.yml:
@@ -209,6 +233,9 @@ artifacts:
   plans/infor-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
+  privacy/infor-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/infor-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -238,6 +265,9 @@ artifacts:
     evidence: declared in the artifact
   sla/infor-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/infor-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/infor-well-known.yml:
     method: unknown
